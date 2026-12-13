@@ -1,6 +1,6 @@
 # Complutum en el móvil · Ruta digital
 
-Página web autocontenida para el **apartado 3** de la ficha del prácticum
+Página web autocontenida para el **apartado 3** de la ficha de la práctica externa
 (Herencia Material: Introducción a la Arqueología, UAM, curso 2026-27).
 
 ## Qué contiene

@@ -3,6 +3,8 @@
 Página web autocontenida para el **apartado 3** de la ficha de la práctica externa
 (Herencia Material: Introducción a la Arqueología, UAM, curso 2026-27).
 
+**En línea:** <https://ozelopez.github.io/ruta-complutum/>
+
 ## Qué contiene
 
 | Archivo | Qué es |

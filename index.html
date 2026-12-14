@@ -75,8 +75,7 @@
   .block + .block{border-top:1px solid var(--line)}
   .section-head{max-width:var(--max); margin:0 auto 26px; padding:0 24px}
   .section-head p{max-width:62ch}
-  .two-col{display:grid; grid-template-columns:1.15fr .85fr; gap:36px; align-items:center; max-width:var(--max); margin:0 auto; padding:0 24px}
-  @media (max-width:820px){ .two-col{grid-template-columns:1fr} }
+  .skyline-figure{max-width:var(--max); margin:0 auto; padding:0 24px}
   figure{margin:0}
   figure img{border-radius:var(--radius); box-shadow:var(--shadow); width:100%}
   figcaption{font-size:.78rem; color:var(--muted); margin-top:8px; line-height:1.5}
@@ -191,19 +190,17 @@
   </div>
 
   <section class="block" id="intro">
-    <div class="two-col">
-      <div>
-        <p class="kicker">La ciudad</p>
-        <h2>Una ciudad romana bajo un barrio</h2>
-        <p>Complutum fue una de las ciudades romanas más importantes del interior peninsular. Hoy yace en buena parte bajo el barrio de Reyes Católicos, y se visita en fragmentos: el circuito del foro, la Casa de los Grifos, la Casa de Hippolytus, el Antiquarium y el MARPA.</p>
-        <p>Esta ruta reúne esos cinco puntos en un solo recorrido digital. No pretende sustituir a la visita: sirve para orientarla antes de salir, para leerla mientras se camina y para volver a ella después. El mapa geolocaliza las paradas; las fichas explican qué se ve y, sobre todo, qué se supone.</p>
-        <p class="small">La Casa de los Grifos está cerrada al público en general mientras se investiga y se trabaja en ella. La ruta se sostiene con el foro, el Antiquarium y el MARPA hasta que abra.</p>
-      </div>
-      <figure>
-        <img src="img/skyline.jpg" alt="Skyline hipotético de Complutum hacia el 300 d. C. con doce edificios numerados y código de certeza." loading="lazy">
-        <figcaption>Skyline hipotético hacia el 300 d. C. La Casa de los Grifos se dibuja en ruina: el panel del yacimiento fecha su incendio a principios del siglo III.</figcaption>
-      </figure>
+    <div class="section-head">
+      <p class="kicker">La ciudad</p>
+      <h2>Una ciudad romana bajo un barrio</h2>
+      <p>Complutum fue una de las ciudades romanas más importantes del interior peninsular. Hoy yace en buena parte bajo el barrio de Reyes Católicos, y se visita en fragmentos: el circuito del foro, la Casa de los Grifos, la Casa de Hippolytus, el Antiquarium y el MARPA.</p>
+      <p>Esta ruta reúne esos cinco puntos en un solo recorrido digital. No pretende sustituir a la visita: sirve para orientarla antes de salir, para leerla mientras se camina y para volver a ella después. El mapa geolocaliza las paradas; las fichas explican qué se ve y, sobre todo, qué se supone.</p>
+      <p class="small">La Casa de los Grifos está cerrada al público en general mientras se investiga y se trabaja en ella. La ruta se sostiene con el foro, el Antiquarium y el MARPA hasta que abra.</p>
     </div>
+    <figure class="skyline-figure">
+      <img src="img/skyline.jpg" alt="Skyline hipotético de Complutum hacia el 300 d. C. con doce edificios numerados y código de certeza." loading="lazy">
+      <figcaption>Skyline hipotético hacia el 300 d. C. La Casa de los Grifos se dibuja en ruina: el panel del yacimiento fecha su incendio a principios del siglo III.</figcaption>
+    </figure>
   </section>
 
   <section class="block" id="guia">

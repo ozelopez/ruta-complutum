@@ -137,20 +137,6 @@
   .gallery .credit{display:block; opacity:.65; font-size:.66rem; margin-top:3px}
   .gallery .credit a{color:inherit}
 
-  /* Legend */
-  .legend{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; max-width:var(--max); margin:0 auto; padding:0 24px}
-  @media (max-width:760px){ .legend{grid-template-columns:1fr} }
-  .legend .item{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; box-shadow:var(--shadow); font-size:.9rem}
-  .swatch{width:100%; height:34px; border-radius:6px; margin-bottom:10px; border:1px solid var(--line)}
-  .sw-doc{background:#8a6b4a}
-  .sw-att{background:repeating-linear-gradient(45deg,#c9a97e 0 6px,#e3c9a6 6px 12px)}
-  .sw-hyp{background:repeating-linear-gradient(90deg,transparent 0 6px,#b4512f 6px 7px); border:1px dashed #b4512f}
-
-  /* Sources */
-  .sources{max-width:var(--max); margin:0 auto; padding:0 24px}
-  .sources ol{padding-left:1.2em}
-  .sources li{margin-bottom:.55em; font-size:.93rem}
-
   /* Share */
   .share{max-width:var(--max); margin:0 auto; padding:0 24px; display:grid; grid-template-columns:1fr auto; gap:30px; align-items:center}
   @media (max-width:700px){ .share{grid-template-columns:1fr} }
@@ -178,8 +164,6 @@
       <a href="#guia">La guía</a>
       <a href="#mapa">Mapa</a>
       <a href="#paradas">Paradas</a>
-      <a href="#metodo">Método</a>
-      <a href="#fuentes">Fuentes</a>
       <a href="#comparte">Comparte</a>
     </nav>
   </div>
@@ -429,54 +413,13 @@
     </div>
   </section>
 
-  <section class="block" id="metodo">
-    <div class="section-head">
-      <p class="kicker">Método</p>
-      <h2>Cómo se señala la certeza</h2>
-      <p>La ruta usa la misma escala de tres niveles que el skyline. Es una propuesta: la documentación oficial suele hablar de «recreación» o «interpretación» sin graduarlas.</p>
-    </div>
-    <div class="legend">
-      <div class="item"><div class="swatch sw-doc"></div><strong>Documentado.</strong> Planta y restos excavados; el alzado se apoya en la reconstrucción publicada.</div>
-      <div class="item"><div class="swatch sw-att"></div><strong>Atestiguado.</strong> Consta que existe, pero no su forma; se completa por paralelos.</div>
-      <div class="item"><div class="swatch sw-hyp"></div><strong>Hipótesis.</strong> Posible o posiblemente así, sin confirmación arqueológica.</div>
-    </div>
-    <div class="section-head" style="margin-top:26px">
-      <p class="small">Las alturas no proceden de excavación: son estimaciones por paralelos y por la reconstrucción publicada. No aparecen teatro, anfiteatro, circo ni acueducto porque ninguna fuente consultada los describe; su ausencia no prueba que no existieran.</p>
-    </div>
-  </section>
-
-  <section class="block" id="fuentes">
-    <div class="section-head">
-      <p class="kicker">Fuentes</p>
-      <h2>De dónde sale cada dato</h2>
-    </div>
-    <div class="sources">
-      <ol>
-        <li>Panel interpretativo del Parque Arqueológico de Complutum (Casa de los Grifos), consultado en la visita de diciembre de 2026; no publicado. Es la fuente más actualizada sobre la casa y la que se sigue para la fecha de destrucción.</li>
-        <li>Sánchez Montes y Rascón Marqués, <em>Guía-catálogo de Complutum, ciudad romana</em>, Guías Arqueológicas de Alcalá de Henares, 1, Ayuntamiento de Alcalá de Henares, 2011.</li>
-        <li>Rascón Marqués y Sánchez Montes, «La basílica y los edificios administrativos del foro de la ciudad romana de Complutum», <em>Anales de Arqueología Cordobesa</em> 20 (2009), 175–202.</li>
-        <li><em>Plan Director de Complutum</em> (2021), con la hipótesis de restitución de los edificios públicos en modelo digital.</li>
-        <li>Recreaciones 3D del Parque Arqueológico de Complutum (complutum.com/renders-recreaciones-3d), versión divulgativa sin escala de certeza.</li>
-        <li>Datos de apertura y superficie del Antiquarium (2 de diciembre de 2024; más de 600 piezas; unos 1.000 m²) y del MARPA (Plaza de las Bernardas, entrada gratuita).</li>
-        <li>Coordenadas: OpenStreetMap (foro, Casa de los Grifos, Antiquarium y Plaza de las Bernardas) y Wikipedia en español (Casa de Hippolytus).</li>
-        <li>Fotografías de la visita: propias (diciembre de 2026), salvo dos piezas del MARPA: la Pátera de Titulcia, de Outisnn (Wikimedia Commons, <em>File:Pátera de Titulcia.JPG</em>, CC BY 3.0, imagen redimensionada), y el mosaico de Leda, de Mario Torquemada.</li>
-      </ol>
-      <p class="small">Aviso de uso: la guía de 2011 prohíbe la reproducción de sus láminas sin autorización escrita. Por eso las imágenes de esta ruta son propias, generadas como ilustración hipotética, y se citan las fuentes en las que se apoyan.</p>
-    </div>
-  </section>
-
   <section class="block" id="comparte">
     <div class="section-head">
       <p class="kicker">Comparte</p>
       <h2>Lleva la ruta en el bolsillo</h2>
-      <p>Este código QR apunta a la dirección desde la que estás abriendo la página. Una vez publicada en línea, el QR llevará directamente a la ruta; si la abres en local, codificará una ruta de archivo y no servirá fuera de este ordenador.</p>
-      <p><button class="btn secondary" type="button" onclick="window.print()">Imprimir o guardar en PDF</button></p>
     </div>
     <div class="wrap share">
-      <div>
-        <p class="small"><strong>Publicación.</strong> Sube la carpeta <code>ruta_complutum/</code> completa (con <code>index.html</code> y la carpeta <code>img/</code>) a Netlify Drop, GitHub Pages, Google Sites o cualquier servidor estático. El QR se genera solo con la dirección pública.</p>
-        <p class="small">Versión: diciembre de 2026 · Textos y edición: Claude · Imágenes: DaVinci AI (Nano Banana 3 y Magi 2) · Mapa: esquema propio sobre coordenadas de OpenStreetMap.</p>
-      </div>
+      <p><button class="btn secondary" type="button" onclick="window.print()">Imprimir o guardar en PDF</button></p>
       <div class="qr-box" id="qrcode" aria-label="Código QR de la ruta"></div>
     </div>
   </section>
